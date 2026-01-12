@@ -384,9 +384,9 @@ print("✅ Combined JSON parts into a single CSV for Tableau!")
 ---
 # Step 9 : Visualization using Tableau
 -
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/24a855b5-ae18-4fda-9085-d279cebbc14b" />
----
+<img width="1920" height="1080" alt="Screenshot (619)" src="https://github.com/user-attachments/assets/ad4c4762-616a-4feb-96ee-e9401e1428ac" />
 
+---
 
 # Summary
 
