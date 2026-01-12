@@ -6,7 +6,7 @@
 
 ## Get the Live Data
 
-![Live Data](https://github.com/user-attachments/assets/846d695d-b9b1-452c-bd2a-e9e102b3f058)
+<img width="1920" height="835" alt="API key getting" src="https://github.com/user-attachments/assets/8d0075bf-dac3-4c15-b428-1ad8dc6a27ed" />
 
 ---
 
@@ -41,8 +41,7 @@
 6. Click **Launch Studio**
 
 ---
-
-![ADF Studio Launch](https://github.com/user-attachments/assets/e724ae8d-e76b-46a1-8d83-35ef88edcc2e)
+<img width="1915" height="906" alt="deployement" src="https://github.com/user-attachments/assets/d6a3aa4d-2720-486a-a60b-318f2778bb9b" />
 
 ---
 
@@ -158,7 +157,8 @@ alpha/output/alpha_stockdata.json
 
 ---
 
-![Sink Dataset](https://github.com/user-attachments/assets/bb1e70ae-beee-49a6-9d33-c09b0620bd83)
+<img width="1920" height="923" alt="json" src="https://github.com/user-attachments/assets/7871ffb2-e2c2-437a-bb31-f1b9c756e251" />
+
 
 ---
 
@@ -232,7 +232,8 @@ alpha_stockdata_20251103_203400.json
 
 ---
 
-![Monitor Pipeline](https://github.com/user-attachments/assets/59cc7082-9674-4483-9ad8-60272c15366f)
+<img width="1920" height="969" alt="Pipeline" src="https://github.com/user-attachments/assets/69addb60-4d5e-46c8-bda2-d2bc8692eafd" />
+
 
 ---
 
@@ -246,11 +247,10 @@ alpha_stockdata_20251103_203400.json
 2. Go to **Data Storage → Containers**
 3. Open **alpha/output/**
 4. Click on your JSON file → **View/Edit**
-
-![Data View 1](https://github.com/user-attachments/assets/546b985d-229f-4c88-a72d-2ac48bbd2042)
-![Data View 2](https://github.com/user-attachments/assets/eea0bf70-d70c-41f7-9cfd-e017505b21a9)
-![Data View 3](https://github.com/user-attachments/assets/c3fb78b3-1714-4978-9fc6-8975c881b3c3)
-![Data View 4](https://github.com/user-attachments/assets/463f8ace-b11e-4c15-9518-8c8322efdf8c)
+<img width="1920" height="918" alt="storagecenter" src="https://github.com/user-attachments/assets/ca88d5d1-41ac-4b49-8b68-89dbd7ef24a5" />
+<img width="1920" height="924" alt="apicontainer" src="https://github.com/user-attachments/assets/de6d8b9a-e53a-493f-88be-0ea812769f1e" />
+<img width="1920" height="929" alt="alphaa" src="https://github.com/user-attachments/assets/ce209b23-a3d1-417c-96f1-4c8836218af6" />
+<img width="1920" height="920" alt="alpha" src="https://github.com/user-attachments/assets/951d6c0d-19e0-4f5e-912a-bcebba00fcd5" />
 
 ---
 
@@ -288,7 +288,8 @@ Node type: Standard_DC4as_v5
 Create cluster
 ```
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0e34b0ab-fcef-411d-9104-090aad0b96d2" />
+<img width="1920" height="1024" alt="databricks" src="https://github.com/user-attachments/assets/5c1387a3-2ac0-43c0-9af9-81fda9135f1c" />
+
 
 --- 
 
